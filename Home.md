@@ -29,7 +29,7 @@ export default function ListaDeBotones() {
   */
   function handleClick(url, id){
     if (!url) {
-  //------------ filtramos todos los que no coinciden (todos menos uno)
+  /*           filtramos todos los que no coinciden (todos menos uno)*/
       setMiLista(miLista.filter(btn => btn.id !== id));
     } else {
       window.open(url, 'newWindow');
