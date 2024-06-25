@@ -2,6 +2,7 @@
 | Commit | Description | Code |
 |----------|----------|----------|
 |  [3fff9c7](https://github.com/enchufin/React_exercises/tree/3fff9c772405d8091c73227a05f17a1ca8a72753)  | Inicio de la sección RespondingEvents con el ejercicio personal de listado de botones  | [< />](https://github.com/enchufin/React_exercises/commit/3fff9c772405d8091c73227a05f17a1ca8a72753)  |
+[f2e1cc4](https://github.com/enchufin/React_exercises/tree/f2e1cc4574d1ee1866be2fbdd70cdf24a60e9aef) | linter pedia la validación de props solución PropTypes de la biblioteca prop-types | [< />](https://github.com/enchufin/React_exercises/commit/f2e1cc4574d1ee1866be2fbdd70cdf24a60e9aef) 
 
 
 ![Captura de Pantalla 2024-06-09 a las 15 41 34](https://github.com/enchufin/React_exercises/assets/6702744/ec6a8f73-86d2-403b-85f5-78b015821a02)
@@ -62,3 +63,4 @@ export default function ListaDeBotones() {
   );
 }
 ``````
+![Captura de Pantalla 2024-06-25 a las 17 31 40](https://github.com/enchufin/React_exercises/assets/6702744/c1249fa1-f340-4e76-9be1-06d6b6bdbba6)
